@@ -2,10 +2,11 @@
 Bywave官网
 
 最新地址：[u.bws.lol](https://u.bws.lol/aff.php?aff=16209)
-
+备用最新地址：[bbww.us](https://bbww.us/aff.php?aff=16209)
 # bywave官网地址
 
 最新地址：[u.bws.lol](https://u.bws.lol/aff.php?aff=16209)
+备用最新地址：[bbww.us](https://bbww.us/aff.php?aff=16209)
 
 ## bywave机场简介
 

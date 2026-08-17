@@ -1,12 +1,10 @@
 # Bywave
 Bywave官网
 
-最新地址：[u.bws.lol](https://u.bws.lol/aff.php?aff=16209)
-备用最新地址：[bbww.us](https://bbww.us/aff.php?aff=16209)
+最新地址：[u.bws.lol](https://u.bws.lol/register?aff=JQFJR9MJ)
 # bywave官网地址
 
-最新地址：[u.bws.lol](https://u.bws.lol/aff.php?aff=16209)
-备用最新地址：[bbww.us](https://bbww.us/aff.php?aff=16209)
+最新地址：[u.bws.lol](https://u.bws.lol/register?aff=JQFJR9MJ)
 
 ## bywave机场简介
 
@@ -14,9 +12,11 @@ ByWave，又称ByWave加速器，是一家优质的高速稳定SS/V2Ray机场，
 
 ByWave机场于近期更换了运营商。
 
+充值可享最高20%赠金
+
 ## bywave优惠码
 
-所有套餐现享8折优惠！使用优惠码：43E3GWANYD
+使用优惠码 BYWAVE 即可享受全场新购或续费7折
 
 ## 特色
 
